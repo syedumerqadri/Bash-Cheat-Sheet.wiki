@@ -122,3 +122,7 @@ You call also use curl for this:
 > Did you notice you can give multi line command by using \ at the end
 > You should try:
 > ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-26.png)
+
+**Unzip tar file:**
+`tar -xf ziped-file.tar`
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-27.png)
