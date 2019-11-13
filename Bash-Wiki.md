@@ -124,5 +124,19 @@ You call also use curl for this:
 > ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-26.png)
 
 **Unzip tar file:**
+
 `tar -xf ziped-file.tar`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-27.png)
+
+**Redirection:**
+
+Consider there is a long file you want to read by scrolling by using pipe "|" you can do this:
+
+`cat textfile.txt | more`
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-28.png)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-29.png)
+>Note: Press Enter to scroll...
+
+
+
