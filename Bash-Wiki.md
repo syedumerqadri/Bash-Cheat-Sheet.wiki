@@ -879,9 +879,11 @@ Globe is just simply wildcard !!!
 
 **Brace Expansion:**
 
-echo {A,B}.js 
-echo {1..5}
-echo {a..z} 
+`echo {A,B}.js`
+
+`echo {1..5}`
+
+`echo {a..z}` 
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-64.png)
 
