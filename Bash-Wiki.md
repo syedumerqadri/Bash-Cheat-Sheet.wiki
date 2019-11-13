@@ -191,13 +191,21 @@ To solve this problem you can use this:
 **Array:**
 
 > car=('BMW' 'Toyota' 'Honda')
+
 > car[2]='Hello' #Declare
+
 > unset car[2] #Remove car second value
+
 > echo "${car[@]}"  #Display all car value
+
 > echo "${car[0]}"  #Display car first value
+
 > echo "${car[1]}"  #Display car second value
+
 > echo "${car[2]}"  #Display car third value
+
 > echo "${!car[@]}" #Value of Index (Format 1)
+
 > echo "${#car[@]}" #Value of Index (Format 2)
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-36.png)
