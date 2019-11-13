@@ -14,5 +14,5 @@ https://twitter.com/B3FOr3uCRYTRY
 **Instagram:**
 https://www.instagram.com/hash_intelligence/
 
-Medium:
+**Medium:**
 https://medium.com/hash-intelligence
