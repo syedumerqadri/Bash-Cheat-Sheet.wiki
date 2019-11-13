@@ -1,5 +1,5 @@
 # Hope it Help's you...
-If you have any suggestion please let me know :smile:
+If you have any suggestion please let us know :smile:
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/51890282_250485195830363_1647197804298240000_o.png)
 
