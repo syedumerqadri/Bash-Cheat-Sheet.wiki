@@ -49,3 +49,7 @@ Now to read the file you can use:
 
 `cat textfile.txt`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-13.png)
+
+To display few lines (Such as first two) you can use:
+`head -n 2 textfile.txt`
+> where -n is number of line from top
