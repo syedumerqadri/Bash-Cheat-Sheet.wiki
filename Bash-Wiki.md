@@ -138,5 +138,509 @@ Consider there is a long file you want to read by scrolling by using pipe "|" yo
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-29.png)
 >Note: Press Enter to scroll...
 
+You can also use:
+echo "example document" | wc
+to count the words in the specific file
+
+You can also redirect output on specific file:
+cat textfile1.txt > textfile2.txt 
+#Using this command you are overwriting textfile1.txt into textfile2.txt
+(pic-30)
+
+If you don't want to overwrite the file you can copy text with:
+cat textfile1.txt >> textfile2.txt
+(pic-31)
+
+To print in new line use /n:
+printf "1\n2\n3\n"
+(pic-32)
+
+You can use sort command to put output in ascending order for example:
+sort <(printf "5\n3\n2")
+(pic-33)
+Try using this and guess it work's:
+printf "Salam %s, I'm %s" Ali Umer
+
+Consider you want to redirect output on specific file by using:
+python hello.py > a.txt
+(pic-34)
+
+Well you try this command if it give error it won't store the output to solve this problem you can use this:
+python hello.py 2> error.log
+(pic-35)
+
+Array:
+car=('BMW' 'Toyota' 'Honda')
+
+car[2]='Hello' #Declare
+unset car[2] #Remove car second value
+echo "${car[@]}"  #Display all car value
+echo "${car[0]}"  #Display car first value
+echo "${car[1]}"  #Display car second value
+echo "${car[2]}"  #Display car third value
+echo "${!car[@]}" #Value of Index (Format 1)
+echo "${#car[@]}" #Value of Index (Format 2)
+(pic-36)
+
+Function's:
+
+#Function
+
+function funcName()
+{
+
+	echo "Hello"
+}
+funcName
+(pic-37)
+
+You can also try:
+function funcCheck()
+{
+
+	rv="Salam"
+	echo "$rv"
+}
+funcCheck
+
+
+Conditional Statement:
+
+count=10          #Declare Variable
+
+if [ $count -eq 10 ]      #Give Condition
+then                      #If its true
+	echo "Condition is true"
+else                            
+	echo "Condition is False"
+fi
+
+(pic-38)
+
+Try using -ne:
+count=10          #Declare Variable
+
+if [ $count -ne 10 ]      #Give Condition ne stands for "Not Equals"
+then                      #If its true
+	echo "Condition is true"
+else                            
+	echo "Condition is False"
+fi
+
+(pic-39)
+
+
+You can also use < and > sign:
+
+count=10          #Declare Variable
+
+if (( $count > 10 ))      #Give Condition ne stands for "Not Equals"
+then                      #If its true
+	echo "Condition is true"
+else                            
+	echo "Condition is False"
+fi
+(pic-40)
+
+Elif command:
+
+
+
+Elif command:
+
+count=10          #Declare Variable
+
+if (( $count > 10 ))      #Give Condition ne stands for "Not Equals"
+then                      #If its true
+	echo "Condition is true"
+
+elif (( $count > 5))
+then
+	echo "Hello Bird !!!"
+
+else                            
+	echo "Condition is False"
+fi
+
+(pic-41)
+
+
+And Operator:
+
+age=5          #Declare Variable
+
+if [ "$age" -gt 18 ] && [ "$age" -lt 40 ]
+then
+	echo "Welcome"
+
+else
+	echo "Noooo"
+fi
+
+(pic-42)
+
+Another way to write "And Operator":
+age=5          #Declare Variable
+
+if [[ "$age" -gt 18  &&  "$age" -lt 40 ]]
+then
+	echo "Welcome"
+
+else
+	echo "Noooo"
+fi
+
+Another way to write "And Operator":
+age=5          #Declare Variable
+
+if [ "$age" -gt 18  -a  "$age" -lt 40 ]
+then
+	echo "Welcome"
+
+else
+	echo "Noooo"
+fi
+
+OR Operator:
+
+age=5          #Declare Variable
+
+if [ "$age" -gt 18  -o  "$age" -lt 40 ] #You can also use || instead of -o
+then
+	echo "Welcome"
+
+else
+	echo "Noooo"
+fi
+(pic-43)
+
+While (Condition 1)
+
+cha=1
+while [ $cha -lt 11  ] 
+do
+	echo "$cha"
+	cha=$(( cha+1 )) 
+done
+(pic-44)
+
+While can also be used:
+#While (Condition 2)
+
+cha=1
+while [[ $cha -lt 11  ]]; do   #It will print it till the 10
+	echo "$cha"
+	cha=$(( cha+1 )) 
+done
+
+#While (Condition 3)
+
+cha=1
+while [[ $cha -le 11  ]]; do   #It will print it till the 11
+	echo "$cha"
+	cha=$(( cha+1 )) 
+done
+
+#until (Condition 4) The until loop is used to execute a given set of commands as long as the given condition evaluates to false.
+
+cha=1
+until [[ $cha -le 11  ]]; do   #It will print it till the 11
+	echo "$cha"
+	cha=$(( cha+1 )) 
+done
+
+
+for loop:
+
+for i in 1 2 3 4 5
+do
+	echo $i
+done
+(pic-45)
+
+Try also using:
+one=Hello
+two=My
+three=Name
+four=is
+five=1337
+for i in $one $two $three $four $five
+do
+	echo $i
+done
+
+and also you can try:
+#for loop (Count)
+
+for i in {1..20}  #Print from 1 to 20
+do
+	echo $i
+done
+
+for i in {a..z}   #Print from a to z (Lower Case)
+do
+	echo $i
+done
+
+for i in {A..Z}   #Print from A to Z (Upper Case)
+do
+	echo $i
+done
+
+Another thing you can do:
+for i in {0..20..2}	# count from 0 to 20 with the gap of 2
+do
+	echo $i
+done
+(pic-46)
+
+
+There is another standardize way to write for loop in bash:
+for (( i=0; i<5; i++ ))
+do
+	echo $i
+done 
+# i=0 is basic declaration
+# i<5 is a condition where it will stop
+# i++ is a action on per step
+(pic-47)
+
+You can can create short script like:
+
+echo "Enter File to Create"
+read filename			#Ask for a file to take as input
+
+if [[ -f "$filename" ]]	# The -f will check that either file exist or not...
+then
+		echo "Text to Append"	#Take user file to put in text...
+		read filetext
+		echo "$filetext" >> $filename	#Redirect text in file
+else
+		echo "$filename don't exist" 	#If file doesn't exist
+	fi
+(pic-48)
+
+You can also make script like this:
+echo "Enter File to read"
+read filename
+
+if [[ -f "$filename" ]]
+then
+		rm $filename
+		echo "File Deleted !!!"
+else
+		echo "$filename don't exist"
+	fi
+
+On conditional statement you can use these condition's:
+[[ -e FILE ]] 	Exists
+[[ -r FILE ]] 	Readable
+[[ -h FILE ]] 	Symlink
+[[ -d FILE ]] 	Directory
+[[ -w FILE ]] 	Writable
+[[ -s FILE ]] 	Size is > 0 bytes
+[[ -f FILE ]] 	File
+[[ -x FILE ]] 	Executable
+[[ FILE1 -nt FILE2 ]] 	1 is more recent than 2
+[[ FILE1 -ot FILE2 ]] 	2 is more recent than 1
+[[ FILE1 -ef FILE2 ]] 	Same files
+[[ -z STRING ]] 	Empty string
+[[ -n STRING ]] 	Not empty string
+[[ STRING == STRING ]] 	Equal
+[[ STRING != STRING ]] 	Not Equal
+[[ NUM -eq NUM ]] 	Equal
+[[ NUM -ne NUM ]] 	Not equal
+[[ NUM -lt NUM ]] 	Less than
+[[ NUM -le NUM ]] 	Less than or equal
+[[ NUM -gt NUM ]] 	Greater than
+[[ NUM -ge NUM ]] 	Greater than or equal
+[[ STRING =~ STRING ]] 	Regexp
+(( NUM < NUM )) 	Numeric conditions
+[[ -o noclobber ]] 	If OPTIONNAME is enabled
+[[ ! EXPR ]] 	Not
+[[ X ]] && [[ Y ]] 	And
+[[ X ]] || [[ Y ]] 	Or 
+
+Some math:
+(pic-49)
+Another Way:
+n1=4
+n2=20
+echo $(expr $n1 + $n2 )
+echo $(expr $n1 + $n2 )
+echo $(expr $n1 \* $n2 )
+echo $(expr $n1 / $n2 )
+echo $(expr $n1 % $n2 )
+
+Small Script to convert Hex value to Decimal:
+echo "Enter Hex Number"
+read Hex
+echo -n "The Decimal value of $Hex is:"
+echo "obase=10; ibase=16; $Hex" | bc
+
+Taking user input with script:
+(pic-50)
+
+To check your current privilege use:
+whoami
+(pic-51)
+
+To check all users:
+cat /etc/passwd
+(pic-52)
+
+To add new user:
+sudo useradd syedumerqadri
+
+To remove any user:
+sudo userdel syedumerqadri
+
+(Note: "cat /etc/passwd | grep syedumerqadri" is used to check specific user)
+(pic-53)
+	
+To check all groups use command:
+	cat /etc/group
+(pic-54)
+To add a new group:
+	groupadd mygroup
+
+To delete any group:
+	groupdel mygroup
+(pic-55)
+
+Permission:
+chmod -x myfile.txt		#To remove permission
+chmod +x myfile.txt	#To give permission
+(pic-56)
+
+
+Color's cheat sheet:
+https://misc.flogisoft.com/bash/tip_colors_and_formatting
+(pic-57)
+
+For random number use:
+$((RANDOM%=200))  # Random number from 0 to 200
+(pic-58)
+
+Another way to apply math:
+a=50
+echo $((a + 200)) 
+(pic-59)
+
+Replace first occurrence of <FROM> to <TO> in most recent command:
+!!:s/<FROM>/<TO>/
+(pic-60)
+
+To check your command history use:
+history
+(pic-61)
+
+
+
+51) Globe Cheat Sheet:
+Globe is just simply wildcard !!!
+
+ls *hel*  #List all elements contain words "hel"
+ls .*hello 		#To view hidden file (You can also use "ls *hello")
+ls hello.*g??		# ? can be any word
+ls ????				#List all with 4 word
+ls hello.*g[ab]		# last can be either hello.aga or hello.agb
+ls report-200[1-9].txt	#To list reports from 2001 to 2009
+echo [A-Z]*berry.???	#To find
+echo [ABCDEFG]*berry.???	#To find
+
+Disable recursive file creation:
+set -o noclobber  
+( It will avoid overlay files (echo "hi" > foo)  Give error when creating a file which already exist)
+(pic-62)
+
+
+Dictionary Cheat Sheet:
+
+declare -A sounds
+sounds[dog]="bark"
+sounds[cow]="moo"
+sounds[bird]="tweet"
+sounds[wolf]="howl"
+
+echo ${sounds[dog]} # Dog's sound
+echo ${sounds[@]}   # All values
+echo ${!sounds[@]}  # All keys
+echo ${#sounds[@]}  # Number of elements
+unset sounds[dog]   # Delete dog
+
+for val in "${sounds[@]}"; do
+  echo $val
+done
+
+for key in "${!sounds[@]}"; do
+  echo $key
+done
+
+Change case of Variable:
+STR="HELLO WORLD!"
+echo ${STR,}   #=> "hELLO WORLD!" (lowercase 1st letter)
+echo ${STR,,}  #=> "hello world!" (all lowercase)
+
+STR="hello world!"
+echo ${STR^}   #=> "Hello world!" (uppercase 1st letter)
+echo ${STR^^}  #=> "HELLO WORLD!" (all uppercase)
+(pic-63)
+
+ Parameter Expansion:
+	name="Umer"
+	echo ${name}
+	echo ${name/U/u}    #=> "umer" (substitution)
+	echo ${name:0:2}    #=> "Um" (slicing)
+	echo ${name::2}     #=> "Um" (slicing)
+	echo ${name::-1}    #=> "Ume" (slicing)
+	echo ${name:(-1)}   #=> "r" (slicing from right)
+	echo ${name:(-2):1} #=> "e" (slicing from right)
+	echo ${food:-Cake}  #=> $food or "Cake"
+	STR="Hello world"
+	echo ${STR:6:5}   # "world"
+	echo ${STR:-5:5}  # "world"
+	${#FOO} #To find length
+
+
+Brace Expansion:
+echo {A,B}.js 
+echo {1..5}
+echo {a..z} 
+(pic-64)
+
+Some CLI Gadget's:
+cal		#calender
+date	#date
+bc		#calculator
+(pic-65)
+
+ 
+To open GUI session:
+nautilus
+
+Open specific directory in GUI:
+xdg-open 
+(pic-66)
+
+To check who is logged in use:
+who
+w		(w is a more detailed who, showing who’s logged in)
+(pic-67)
+
+Some text processing:
+	uniq file.txt   #To remove repeating  and just display one	
+	sort file.txt #Sort
+	diff a b		# diff will report which lines differ between two files
+	cmp a b	#reports which bytes differ between two files
+
+
+(Note: grep,awk and sed is detail topic i will cover it in future)
+
+I know it is kind of random and i miss a lot...
+But if you want to find a documentation of specific command use:
+man
+For example: 
+(68 and 69)
 
 
