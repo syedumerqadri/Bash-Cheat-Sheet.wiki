@@ -1,6 +1,6 @@
 # Useful Guide for Bash Scripting
 
-**Creating bash file: **
+**Creating bash file:**
 
 `touch bashfile.sh`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-1.png)
@@ -27,18 +27,18 @@ Linux Terminal Commands run on bash,Try writing "ls" in bashfile.sh and execute 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-6.png)
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-7.png)
 
-**If you want to rewrite last command type:**
+**If you want to rewrite last command type**
 `!!`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-8.png)
 
-**Comment's in Bash:**
+**Comment's in Bash**
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-9.png)
 
-**To check current directory type:**
+**To check current directory type**
 `pwd`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-10.png)
 
-**Reading file:**
+**Reading file**
 
 First create a text file
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-11.png)
