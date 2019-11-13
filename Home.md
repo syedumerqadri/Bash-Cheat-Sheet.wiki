@@ -16,3 +16,9 @@ To give it permission write:
 
 `chmod +x bashfile.sh`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-3.png)
+
+edit your "bashfile.sh" and write:
+echo "Hello World"
+then execute it...
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-4.png)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-5.png)
