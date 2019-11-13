@@ -60,7 +60,26 @@ Same as that if you want to view last 2 lines you can use:
 > where -n is number of line (from the last)
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-15.png)
 
+**To declare variable in bash use**
+`myvar=hello`
+> Remember no gaps between it
+and to call variable type dollar sign before variable and echo it:
+`echo $myvar`
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-16.png)
 
+**Aliases**
+A shell alias is a shortcut to reference a command. It can be used to avoid typing long commands
+So instead of writing this:
+>  ls -l -a -h -t
+You can write this:
+`alias lsss="ls -l -a -h -t"`
+and use it like this:
+`lsss`
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-17.png)
+To remove alias you can use this:
+unalias lsss
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-18.png)
+> To check all alias use command "printenv"
 
 
 
