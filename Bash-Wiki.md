@@ -42,5 +42,10 @@ Linux Terminal Commands run on bash,Try writing "ls" in bashfile.sh and execute 
 
 First create a text file
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-11.png)
+Then write something in it
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-12.png)
 
+Now to read the file you can use:
 
+`cat textfile.txt`
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-13.png)
