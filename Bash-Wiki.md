@@ -150,52 +150,68 @@ Consider there is a long file you want to read by scrolling by using pipe "|" yo
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-30.png)
 
 
-If you don't want to overwrite the file you can copy text with:
-cat textfile1.txt >> textfile2.txt
-(pic-31)
+**If you don't want to overwrite the file you can copy text with:**
 
-To print in new line use /n:
-printf "1\n2\n3\n"
-(pic-32)
+`cat textfile1.txt >> textfile2.txt`
 
-You can use sort command to put output in ascending order for example:
-sort <(printf "5\n3\n2")
-(pic-33)
-Try using this and guess it work's:
-printf "Salam %s, I'm %s" Ali Umer
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-31.png)
 
-Consider you want to redirect output on specific file by using:
-python hello.py > a.txt
-(pic-34)
 
+**To print in new line use /n:**
+
+`printf "1\n2\n3\n"`
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-32.png)
+
+Sorting in printf:
+
+> sort <(printf "5\n3\n2")
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-33.png)
+
+
+**Try using this and guess it work's:**
+
+`printf "Salam %s, I'm %s" Ali Umer`
+
+**Consider you want to redirect output on specific file by using:**
+
+`python hello.py > a.txt`
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-34.png)
+
+**Can't Redirect Log:**
 Well you try this command if it give error it won't store the output to solve this problem you can use this:
-python hello.py 2> error.log
-(pic-35)
 
-Array:
-car=('BMW' 'Toyota' 'Honda')
+`python hello.py 2> error.log`
 
-car[2]='Hello' #Declare
-unset car[2] #Remove car second value
-echo "${car[@]}"  #Display all car value
-echo "${car[0]}"  #Display car first value
-echo "${car[1]}"  #Display car second value
-echo "${car[2]}"  #Display car third value
-echo "${!car[@]}" #Value of Index (Format 1)
-echo "${#car[@]}" #Value of Index (Format 2)
-(pic-36)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-35.png)
 
-Function's:
 
-#Function
+**Array:**
 
-function funcName()
-{
+> car=('BMW' 'Toyota' 'Honda')
+> car[2]='Hello' #Declare
+> unset car[2] #Remove car second value
+> echo "${car[@]}"  #Display all car value
+> echo "${car[0]}"  #Display car first value
+> echo "${car[1]}"  #Display car second value
+> echo "${car[2]}"  #Display car third value
+> echo "${!car[@]}" #Value of Index (Format 1)
+> echo "${#car[@]}" #Value of Index (Format 2)
 
-	echo "Hello"
-}
-funcName
-(pic-37)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-36.png)
+
+**Function's:**
+
+> function funcName()
+> {
+> 
+> 	echo "Hello"
+> }
+> funcName
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-37.png)
 
 You can also try:
 function funcCheck()
