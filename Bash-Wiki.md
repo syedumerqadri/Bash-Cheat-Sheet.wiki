@@ -275,39 +275,45 @@ Try using -ne:
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-39.png)
 
 
-You can also use < and > sign:
+**You can also use < and > sign:**
 
-count=10          #Declare Variable
+> count=10          #Declare Variable
+>
+> if (( $count > 10 ))      #Give Condition ne stands for "Not Equals"
+> then                      #If its true
+>	echo "Condition is true"
+> else                            
+>	echo "Condition is False"
+> fi
 
-if (( $count > 10 ))      #Give Condition ne stands for "Not Equals"
-then                      #If its true
-	echo "Condition is true"
-else                            
-	echo "Condition is False"
-fi
-(pic-40)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-39.png)
 
-Elif command:
+**Elif command:**
+
+> count=10          #Declare Variable
 
 
+> if (( $count > 10 ))      #Give Condition ne stands for "Not Equals"
 
-Elif command:
+> then                      #If its true
 
-count=10          #Declare Variable
+>	echo "Condition is true"
 
-if (( $count > 10 ))      #Give Condition ne stands for "Not Equals"
-then                      #If its true
-	echo "Condition is true"
 
-elif (( $count > 5))
-then
-	echo "Hello Bird !!!"
+> elif (( $count > 5))
 
-else                            
-	echo "Condition is False"
-fi
+> then
 
-(pic-41)
+>	echo "Hello Bird !!!"
+
+
+> else
+                            
+>	echo "Condition is False"
+
+> fi
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-40.png)
 
 
 And Operator:
