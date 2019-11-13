@@ -224,39 +224,55 @@ To solve this problem you can use this:
 You can also try:
 
 >function funcCheck()
+
 >{
->
+
 >	rv="Salam"
+
 >	echo "$rv"
+
 > }
+
 >
+
 >funcCheck
 
 
 **Conditional Statement:**
 
 > count=10          #Declare Variable
->
+
+
 > if [ $count -eq 10 ]      #Give Condition
+
 > then                      #If its true
+
 > 	echo "Condition is true"
-> else                            
+
+> else  
+                          
 > 	echo "Condition is False"
+
 > fi
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-38.png)
 
 Try using -ne:
-count=10          #Declare Variable
+> count=10          #Declare Variable
 
-if [ $count -ne 10 ]      #Give Condition ne stands for "Not Equals"
-then                      #If its true
-	echo "Condition is true"
-else                            
-	echo "Condition is False"
-fi
+> if [ $count -ne 10 ]      #Give Condition ne stands for "Not Equals"
 
-(pic-39)
+>then                      #If its true
+
+>	echo "Condition is true"
+
+> else                            
+
+>	echo "Condition is False"
+
+> fi
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-39.png)
 
 
 You can also use < and > sign:
