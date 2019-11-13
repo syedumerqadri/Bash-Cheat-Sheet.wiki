@@ -170,18 +170,18 @@ Sorting in printf:
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-33.png)
 
 
-**Try using this and guess it work's:**
+**Try using this and guess how it work's:**
 
 `printf "Salam %s, I'm %s" Ali Umer`
 
-**Consider you want to redirect output on specific file by using:**
+**Redirection with error doesn't work**
 
 `python hello.py > a.txt`
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-34.png)
 
 **Can't Redirect Log:**
-Well you try this command if it give error it won't store the output to solve this problem you can use this:
+To solve this problem you can use this:
 
 `python hello.py 2> error.log`
 
