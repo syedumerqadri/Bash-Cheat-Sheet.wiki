@@ -68,7 +68,8 @@ and to call variable type dollar sign before variable and echo it:
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-16.png)
 
 **Aliases**
-A shell alias is a shortcut to reference a command. It can be used to avoid typing long commands
+
+alias is a shortcut to reference a command. It can be used to avoid typing long commands
 So instead of writing this:
 `ls -l -a -h -t`
 You can write this:
