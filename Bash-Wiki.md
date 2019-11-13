@@ -70,7 +70,7 @@ and to call variable type dollar sign before variable and echo it:
 **Aliases**
 A shell alias is a shortcut to reference a command. It can be used to avoid typing long commands
 So instead of writing this:
->  ls -l -a -h -t
+`ls -l -a -h -t`
 You can write this:
 `alias lsss="ls -l -a -h -t"`
 and use it like this:
