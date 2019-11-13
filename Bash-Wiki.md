@@ -345,7 +345,7 @@ Try using -ne:
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-42.png)
 
-**Another ways to write "And Operator"**
+**Other ways to write "And Operator"**
 > age=5          #Declare Variable
 
 > if [[ "$age" -gt 18  &&  "$age" -lt 40 ]]
@@ -393,87 +393,133 @@ Try using -ne:
 
 > fi
 
-(pic-43)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-43.png)
 
-While (Condition 1)
+**While (Condition 1)**
 
-cha=1
-while [ $cha -lt 11  ] 
-do
-	echo "$cha"
-	cha=$(( cha+1 )) 
-done
-(pic-44)
+> cha=1
 
-While can also be used:
-#While (Condition 2)
+> while [ $cha -lt 11  ]
 
-cha=1
-while [[ $cha -lt 11  ]]; do   #It will print it till the 10
-	echo "$cha"
-	cha=$(( cha+1 )) 
-done
+> do
 
-#While (Condition 3)
+> 	echo "$cha"
 
-cha=1
-while [[ $cha -le 11  ]]; do   #It will print it till the 11
-	echo "$cha"
-	cha=$(( cha+1 )) 
-done
+> 	cha=$(( cha+1 )) 
 
-#until (Condition 4) The until loop is used to execute a given set of commands as long as the given condition evaluates to false.
+> done
 
-cha=1
-until [[ $cha -le 11  ]]; do   #It will print it till the 11
-	echo "$cha"
-	cha=$(( cha+1 )) 
-done
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-44.png)
 
 
-for loop:
+**While (Condition 2)**
 
-for i in 1 2 3 4 5
-do
-	echo $i
-done
-(pic-45)
+> cha=1
+
+> while [[ $cha -lt 11  ]]; do   #It will print it till the 10
+
+> 	 echo "$cha"
+
+> 	 cha=$(( cha+1 ))
+
+> done
+
+**While (Condition 3)**
+
+> cha=1
+
+> while [[ $cha -le 11  ]]; do   #It will print it till the 11
+
+> 	echo "$cha"
+
+> 	cha=$(( cha+1 )) 
+
+> done
+
+**until (Condition 4) **
+The until loop is used to execute a given set of commands as long as the given condition evaluates to false.
+
+> cha=1
+
+> until [[ $cha -le 11  ]]; do   #It will print it till the 11
+
+> 	echo "$cha"
+
+> 	cha=$(( cha+1 )) 
+
+> done
+
+
+**for loop:**
+
+> for i in 1 2 3 4 5
+
+> do
+
+> 	echo $i
+
+> done
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-45.png)
 
 Try also using:
-one=Hello
-two=My
-three=Name
-four=is
-five=1337
-for i in $one $two $three $four $five
-do
-	echo $i
-done
 
-and also you can try:
-#for loop (Count)
+> one=Hello
 
-for i in {1..20}  #Print from 1 to 20
-do
-	echo $i
-done
+> two=My
 
-for i in {a..z}   #Print from a to z (Lower Case)
-do
-	echo $i
-done
+> three=Name
 
-for i in {A..Z}   #Print from A to Z (Upper Case)
-do
-	echo $i
-done
+> four=is
 
-Another thing you can do:
-for i in {0..20..2}	# count from 0 to 20 with the gap of 2
-do
-	echo $i
-done
-(pic-46)
+> five=1337
+
+> for i in $one $two $three $four $five
+
+> do
+
+> 	echo $i
+
+> done
+
+
+**for loop (Count)**
+
+> for i in {1..20}  #Print from 1 to 20
+
+> do
+
+> 	echo $i
+
+> done
+
+> for i in {a..z}   #Print from a to z (Lower Case)
+
+> do
+
+> 	echo $i
+
+> done
+
+> for i in {A..Z}   #Print from A to Z (Upper Case)
+
+> do
+
+> 	echo $i
+
+> done
+
+> Another thing you can do:
+
+> for i in {0..20..2}	# count from 0 to 20 with the gap of 2
+
+> do
+
+> 	echo $i
+
+> done
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-46.png)
 
 
 There is another standardize way to write for loop in bash:
