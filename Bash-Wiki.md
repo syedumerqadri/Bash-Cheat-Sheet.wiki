@@ -213,10 +213,14 @@ To solve this problem you can use this:
 **Function's:**
 
 > function funcName()
+
 > {
-> 
+
+
 > 	echo "Hello"
+
 > }
+
 > funcName
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-37.png)
@@ -278,12 +282,19 @@ Try using -ne:
 **You can also use < and > sign:**
 
 > count=10          #Declare Variable
+
 >
+
 > if (( $count > 10 ))      #Give Condition ne stands for "Not Equals"
+
 > then                      #If its true
+
 >	echo "Condition is true"
-> else                            
+
+> else                          
+  
 >	echo "Condition is False"
+
 > fi
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-39.png)
