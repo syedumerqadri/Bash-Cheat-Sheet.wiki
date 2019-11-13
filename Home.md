@@ -22,3 +22,12 @@ echo "Hello World"
 then execute it...
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-4.png)
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-5.png)
+
+Linux Terminal Commands run on bash,Try writing "ls" in bashfile.sh and execute it:
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-6.png)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-7.png)
+
+If you want to rewrite last command type:
+`!!`
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-8.png)
+
