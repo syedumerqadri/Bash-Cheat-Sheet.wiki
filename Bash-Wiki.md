@@ -222,13 +222,15 @@ To solve this problem you can use this:
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-37.png)
 
 You can also try:
-function funcCheck()
-{
 
-	rv="Salam"
-	echo "$rv"
-}
-funcCheck
+>function funcCheck()
+>{
+>
+>	rv="Salam"
+>	echo "$rv"
+> }
+>
+>funcCheck
 
 
 Conditional Statement:
