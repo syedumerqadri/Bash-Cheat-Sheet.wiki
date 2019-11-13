@@ -82,6 +82,26 @@ unalias lsss
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-18.png)
 > To check all alias use command "printenv"
 
+**Change Prompt**
+You can change prompt setting by using:
 
+`export PS1="\ncommand here> " `
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-19.png)
 
+You can also use color in prompt:
+
+`export PS1="\e[1;31m\nCODE: \e[39m"`
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-20.png)
+
+Setting won't be same forever it will change to default as you close the terminal
+to make them permanent change ".bashrc"
+> Note: Don't edit anything unless you know what you are doing
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-21.png)
+
+I have edit my .bashrc and add the path of my art:
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-22.png)
+
+Now whenever i open  my terminal it will show the art:
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-23.png)
 
