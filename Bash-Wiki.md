@@ -106,17 +106,22 @@ I have edit my .bashrc and add the path of my art:
 Now whenever i open  my terminal it will show the art:
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-23.png)
 
-**Download file you can use command line:**
+**Download file using command line:**
 
 `wget \`
+
 `http://releases.ubuntu.com/18.10/ubuntu-18.10-desktop-amd64.iso`
+
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-24.png)
 
 You call also use curl for this:
 
 `curl \`
+
 `http://releases.ubuntu.com/18.10/ubuntu-18.10-desktop-amd64.iso \`
+
 `--output ubuntu.iso`
+
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-25.png)
 
 > Did you notice you can give multi line command by using \ at the end
@@ -395,7 +400,7 @@ Try using -ne:
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-43.png)
 
-**While (Condition 1)**
+**While Loop (Condition 1)**
 
 > cha=1
 
@@ -412,7 +417,7 @@ Try using -ne:
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-44.png)
 
 
-**While (Condition 2)**
+**While Loop (Condition 2)**
 
 > cha=1
 
@@ -424,7 +429,7 @@ Try using -ne:
 
 > done
 
-**While (Condition 3)**
+**While Loop (Condition 3)**
 
 > cha=1
 
@@ -436,7 +441,8 @@ Try using -ne:
 
 > done
 
-**until (Condition 4)**
+**until loop (Condition 4)**
+
 The until loop is used to execute a given set of commands as long as the given condition evaluates to false.
 
 > cha=1
@@ -540,7 +546,7 @@ Try also using:
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-47.png)
 
-Short script (Practice Time) :
+**A file reading script:**
 
 > echo "Enter File to Create"
 
@@ -550,21 +556,21 @@ Short script (Practice Time) :
 
 > then
 
-> 		echo "Text to Append"	#Take user file to put in text...
+> echo "Text to Append"	#Take user file to put in text...
 
-> 		read filetext
+> read filetext
 
-> 		echo "$filetext" >> $filename	#Redirect text in file
+> echo "$filetext" >> $filename	#Redirect text in file
 
 > else
 
-> 		echo "$filename don't exist" 	#If file doesn't exist
+> echo "$filename don't exist" 	#If file doesn't exist
 
-> 	fi
+> fi
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-48.png)
 
-> You can also make script like this:
+You can also make script like this:
 
 > echo "Enter File to read"
 
@@ -642,6 +648,8 @@ Short script (Practice Time) :
 
 **Some math:**
 
+See the picture:
+
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-49.png)
 
 
@@ -672,6 +680,7 @@ Short script (Practice Time) :
 > echo "obase=10; ibase=16; $Hex" | bc
 
 **Taking user input with script:**
+See the image
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-50.png)
 
@@ -826,31 +835,50 @@ Globe is just simply wildcard !!!
 **Change case of Variable:**
 
 `STR="HELLO WORLD!"`
+
 `echo ${STR,} `  #=> "hELLO WORLD!" (lowercase 1st letter)
+
 `echo ${STR,,}`  #=> "hello world!" (all lowercase)
 
 `STR="hello world!"`
+
 `echo ${STR^}`   #=> "Hello world!" (uppercase 1st letter)
+
 `echo ${STR^^}`  #=> "HELLO WORLD!" (all uppercase)
+
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-63.png)
 
 **Parameter Expansion:**
-	name="Umer"
-	echo ${name}
-	echo ${name/U/u}    #=> "umer" (substitution)
-	echo ${name:0:2}    #=> "Um" (slicing)
-	echo ${name::2}     #=> "Um" (slicing)
-	echo ${name::-1}    #=> "Ume" (slicing)
-	echo ${name:(-1)}   #=> "r" (slicing from right)
-	echo ${name:(-2):1} #=> "e" (slicing from right)
-	echo ${food:-Cake}  #=> $food or "Cake"
-	STR="Hello world"
-	echo ${STR:6:5}   # "world"
-	echo ${STR:-5:5}  # "world"
-	${#FOO} #To find length
+
+	`name="Umer"`
+
+	`echo ${name}`
+
+	`echo ${name/U/u}`    #=> "umer" (substitution)
+
+	`echo ${name:0:2}`    #=> "Um" (slicing)
+
+	`echo ${name::2}`     #=> "Um" (slicing)
+
+	`echo ${name::-1}`    #=> "Ume" (slicing)
+
+	`echo ${name:(-1)}`   #=> "r" (slicing from right)
+
+	`echo ${name:(-2):1}` #=> "e" (slicing from right)
+
+	`echo ${food:-Cake}`  #=> $food or "Cake"
+
+	`STR="Hello world"`
+
+	`echo ${STR:6:5}`   # "world"
+
+	`echo ${STR:-5:5}`  # "world"
+
+	`${#FOO}` #To find length
 
 
 **Brace Expansion:**
+
 echo {A,B}.js 
 echo {1..5}
 echo {a..z} 
@@ -860,7 +888,9 @@ echo {a..z}
 **Some CLI Gadget's:**
 
 `cal`		#calender
+
 `date`	#date
+
 `bc`		#calculator
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-65.png)
@@ -880,15 +910,19 @@ echo {a..z}
 **To check who is logged in use:**
 
 `who`
+
 `w`		(w is a more detailed who, showing who’s logged in)
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-67.png)
 
 **Some text processing:**
 
-	`uniq file.txt`   #To remove repeating  and just display one	`
+	`uniq file.txt`   #To remove repeating  and just display one
+	`
 	`sort file.txt` #Sort
+
 	`diff a b`		# diff will report which lines differ between two files
+
 	`cmp a b`	#reports which bytes differ between two files
 
 
@@ -896,8 +930,11 @@ echo {a..z}
 
 
 ## if you want to find a documentation of specific command use:
+
 `man`
+
 For example: 
+
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-68.png)
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-69.png)
 
