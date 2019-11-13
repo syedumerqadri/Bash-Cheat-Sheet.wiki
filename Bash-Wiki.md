@@ -297,7 +297,7 @@ Try using -ne:
 
 > fi
 
-![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-39.png)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-40.png)
 
 **Elif command:**
 
@@ -324,7 +324,7 @@ Try using -ne:
 
 > fi
 
-![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-40.png)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-41.png)
 
 
 **And Operator:**
@@ -343,7 +343,7 @@ Try using -ne:
 
 > fi
 
-(pic-42)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-42.png)
 
 Another way to write "And Operator":
 age=5          #Declare Variable
