@@ -233,18 +233,18 @@ You can also try:
 >funcCheck
 
 
-Conditional Statement:
+**Conditional Statement:**
 
-count=10          #Declare Variable
+> count=10          #Declare Variable
+>
+> if [ $count -eq 10 ]      #Give Condition
+> then                      #If its true
+> 	echo "Condition is true"
+> else                            
+> 	echo "Condition is False"
+> fi
 
-if [ $count -eq 10 ]      #Give Condition
-then                      #If its true
-	echo "Condition is true"
-else                            
-	echo "Condition is False"
-fi
-
-(pic-38)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-38.png)
 
 Try using -ne:
 count=10          #Declare Variable
