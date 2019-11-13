@@ -436,7 +436,7 @@ Try using -ne:
 
 > done
 
-**until (Condition 4) **
+**until (Condition 4)**
 The until loop is used to execute a given set of commands as long as the given condition evaluates to false.
 
 > cha=1
@@ -522,140 +522,233 @@ Try also using:
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-46.png)
 
 
-There is another standardize way to write for loop in bash:
-for (( i=0; i<5; i++ ))
-do
-	echo $i
-done 
-# i=0 is basic declaration
-# i<5 is a condition where it will stop
-# i++ is a action on per step
-(pic-47)
+**standardize way to write for loop in bash:**
 
-You can can create short script like:
+> for (( i=0; i<5; i++ ))
 
-echo "Enter File to Create"
-read filename			#Ask for a file to take as input
+> do
 
-if [[ -f "$filename" ]]	# The -f will check that either file exist or not...
-then
-		echo "Text to Append"	#Take user file to put in text...
-		read filetext
-		echo "$filetext" >> $filename	#Redirect text in file
-else
-		echo "$filename don't exist" 	#If file doesn't exist
-	fi
-(pic-48)
+> 	echo $i
 
-You can also make script like this:
-echo "Enter File to read"
-read filename
+> done 
 
-if [[ -f "$filename" ]]
-then
-		rm $filename
-		echo "File Deleted !!!"
-else
-		echo "$filename don't exist"
-	fi
+>i=0 is basic declaration
 
-On conditional statement you can use these condition's:
-[[ -e FILE ]] 	Exists
-[[ -r FILE ]] 	Readable
-[[ -h FILE ]] 	Symlink
-[[ -d FILE ]] 	Directory
-[[ -w FILE ]] 	Writable
-[[ -s FILE ]] 	Size is > 0 bytes
-[[ -f FILE ]] 	File
-[[ -x FILE ]] 	Executable
-[[ FILE1 -nt FILE2 ]] 	1 is more recent than 2
-[[ FILE1 -ot FILE2 ]] 	2 is more recent than 1
-[[ FILE1 -ef FILE2 ]] 	Same files
-[[ -z STRING ]] 	Empty string
-[[ -n STRING ]] 	Not empty string
-[[ STRING == STRING ]] 	Equal
-[[ STRING != STRING ]] 	Not Equal
-[[ NUM -eq NUM ]] 	Equal
-[[ NUM -ne NUM ]] 	Not equal
-[[ NUM -lt NUM ]] 	Less than
-[[ NUM -le NUM ]] 	Less than or equal
-[[ NUM -gt NUM ]] 	Greater than
-[[ NUM -ge NUM ]] 	Greater than or equal
-[[ STRING =~ STRING ]] 	Regexp
-(( NUM < NUM )) 	Numeric conditions
-[[ -o noclobber ]] 	If OPTIONNAME is enabled
-[[ ! EXPR ]] 	Not
-[[ X ]] && [[ Y ]] 	And
-[[ X ]] || [[ Y ]] 	Or 
+>i<5 is a condition where it will stop
 
-Some math:
-(pic-49)
-Another Way:
-n1=4
-n2=20
-echo $(expr $n1 + $n2 )
-echo $(expr $n1 + $n2 )
-echo $(expr $n1 \* $n2 )
-echo $(expr $n1 / $n2 )
-echo $(expr $n1 % $n2 )
+>i++ is a action on per step
 
-Small Script to convert Hex value to Decimal:
-echo "Enter Hex Number"
-read Hex
-echo -n "The Decimal value of $Hex is:"
-echo "obase=10; ibase=16; $Hex" | bc
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-47.png)
 
-Taking user input with script:
-(pic-50)
+Short script (Practice Time) :
 
-To check your current privilege use:
-whoami
-(pic-51)
+> echo "Enter File to Create"
 
-To check all users:
-cat /etc/passwd
-(pic-52)
+> read filename			#Ask for a file to take as input
 
-To add new user:
-sudo useradd syedumerqadri
+> if [[ -f "$filename" ]]	# The -f will check that either file exist or not...
 
-To remove any user:
-sudo userdel syedumerqadri
+> then
 
-(Note: "cat /etc/passwd | grep syedumerqadri" is used to check specific user)
-(pic-53)
+> 		echo "Text to Append"	#Take user file to put in text...
+
+> 		read filetext
+
+> 		echo "$filetext" >> $filename	#Redirect text in file
+
+> else
+
+> 		echo "$filename don't exist" 	#If file doesn't exist
+
+> 	fi
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-48.png)
+
+> You can also make script like this:
+
+> echo "Enter File to read"
+
+**read filename**
+
+> if [[ -f "$filename" ]]
+
+> then
+
+> 		rm $filename
+
+> 		echo "File Deleted !!!"
+
+> else
+
+> 		echo "$filename don't exist"
+
+> 	fi
+
+**On conditional statement you can use these condition's:**
+
+> [[ -e FILE ]] 	Exists
+
+> [[ -r FILE ]] 	Readable
+
+> [[ -h FILE ]] 	Symlink
+
+> [[ -d FILE ]] 	Directory
+
+> [[ -w FILE ]] 	Writable
+
+> [[ -s FILE ]] 	Size is > 0 bytes
+
+> [[ -f FILE ]] 	File
+
+> [[ -x FILE ]] 	Executable
+
+> [[ FILE1 -nt FILE2 ]] 	1 is more recent than 2
+
+> [[ FILE1 -ot FILE2 ]] 	2 is more recent than 1
+
+> [[ FILE1 -ef FILE2 ]] 	Same files
+
+> [[ -z STRING ]] 	Empty string
+
+> [[ -n STRING ]] 	Not empty string
+
+> [[ STRING == STRING ]] 	Equal
+
+> [[ STRING != STRING ]] 	Not Equal
+
+> [[ NUM -eq NUM ]] 	Equal
+
+> [[ NUM -ne NUM ]] 	Not equal
+
+> [[ NUM -lt NUM ]] 	Less than
+
+> [[ NUM -le NUM ]] 	Less than or equal
+
+> [[ NUM -gt NUM ]] 	Greater than
+
+> [[ NUM -ge NUM ]] 	Greater than or equal
+
+> [[ STRING =~ STRING ]] 	Regexp
+
+> (( NUM < NUM )) 	Numeric conditions
+
+> [[ -o noclobber ]] 	If OPTIONNAME is enabled
+
+> [[ ! EXPR ]] 	Not
+
+> [[ X ]] && [[ Y ]] 	And
+
+> [[ X ]] || [[ Y ]] 	Or 
+
+**Some math:**
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-49.png)
+
+
+**Another Way:**
+
+> n1=4
+
+> n2=20
+
+> echo $(expr $n1 + $n2 )
+
+> echo $(expr $n1 + $n2 )
+
+> echo $(expr $n1 \* $n2 )
+
+> echo $(expr $n1 / $n2 )
+
+> echo $(expr $n1 % $n2 )
+
+**Small Script to convert Hex value to Decimal:**
+
+> echo "Enter Hex Number"
+
+> read Hex
+
+> echo -n "The Decimal value of $Hex is:"
+
+> echo "obase=10; ibase=16; $Hex" | bc
+
+**Taking user input with script:**
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-50.png)
+
+**To check your current privilege use:**
+
+`whoami`
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-51.png)
+
+**To check all users:**
+
+`cat /etc/passwd`
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-52.png)
+
+
+**To add new user:**
+
+`sudo useradd syedumerqadri`
+
+**To remove any user:**
+
+`sudo userdel syedumerqadri`
+
+> Note: "cat /etc/passwd | grep syedumerqadri" is used to check specific user
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-53.png)
 	
-To check all groups use command:
-	cat /etc/group
-(pic-54)
-To add a new group:
-	groupadd mygroup
+**To check all groups use command:**
 
-To delete any group:
-	groupdel mygroup
-(pic-55)
+`cat /etc/group`
 
-Permission:
-chmod -x myfile.txt		#To remove permission
-chmod +x myfile.txt	#To give permission
-(pic-56)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-54.png)
 
 
-Color's cheat sheet:
+**To add a new group:**
+
+`groupadd mygroup`
+
+**To delete any group:**
+
+`groupdel mygroup`
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-55.png)
+
+**Permission:**
+
+`chmod -x myfile.txt`		#To remove permission
+
+`chmod +x myfile.txt`	#To give permission
+
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-56.png)
+
+
+**Color's cheat sheet:**
+
 https://misc.flogisoft.com/bash/tip_colors_and_formatting
-(pic-57)
 
-For random number use:
-$((RANDOM%=200))  # Random number from 0 to 200
-(pic-58)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-57.png)
 
-Another way to apply math:
-a=50
-echo $((a + 200)) 
-(pic-59)
+**For random number use:**
 
-Replace first occurrence of <FROM> to <TO> in most recent command:
-!!:s/<FROM>/<TO>/
+`$((RANDOM%=200))`    # Random number from 0 to 200
+
+
+
+**Another way to apply math:**
+
+`a=50`
+`echo $((a + 200)) `
+`(pic-59)`
+
+**Replace first occurrence of <FROM> to <TO> in most recent command:**
+
+`!!:s/<FROM>/<TO>/`
+
 (pic-60)
 
 To check your command history use:
