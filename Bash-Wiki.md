@@ -52,4 +52,5 @@ Now to read the file you can use:
 
 To display few lines (Such as first two) you can use:
 `head -n 2 textfile.txt`
-> where -n is number of line from top
+> where -n is the number of line from the top
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-14.png)
