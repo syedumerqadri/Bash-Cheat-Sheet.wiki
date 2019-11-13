@@ -83,6 +83,7 @@ unalias lsss
 > To check all alias use command "printenv"
 
 **Change Prompt**
+
 You can change prompt setting by using:
 
 `export PS1="\ncommand here> " `
