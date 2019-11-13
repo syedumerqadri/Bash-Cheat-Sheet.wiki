@@ -107,6 +107,7 @@ Now whenever i open  my terminal it will show the art:
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-23.png)
 
 **Download file you can use command line:**
+
 `wget \`
 `http://releases.ubuntu.com/18.10/ubuntu-18.10-desktop-amd64.iso`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-24.png)
@@ -114,9 +115,7 @@ Now whenever i open  my terminal it will show the art:
 You call also use curl for this:
 
 `curl \`
-
 `http://releases.ubuntu.com/18.10/ubuntu-18.10-desktop-amd64.iso \`
-
 `--output ubuntu.iso`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-25.png)
 
