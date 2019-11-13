@@ -138,14 +138,17 @@ Consider there is a long file you want to read by scrolling by using pipe "|" yo
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-29.png)
 >Note: Press Enter to scroll...
 
-You can also use:
-echo "example document" | wc
-to count the words in the specific file
 
-You can also redirect output on specific file:
-cat textfile1.txt > textfile2.txt 
-#Using this command you are overwriting textfile1.txt into textfile2.txt
-(pic-30)
+**To count word from any file:**
+
+`echo "example document" | wc`
+
+**Redirect output on specific file:**
+
+`cat textfile1.txt > textfile2.txt `
+> Using this command you are overwriting textfile1.txt into textfile2.txt
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-30.png)
+
 
 If you don't want to overwrite the file you can copy text with:
 cat textfile1.txt >> textfile2.txt
