@@ -119,3 +119,6 @@ You call also use curl for this:
 `--output ubuntu.iso`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-25.png)
 
+> Did you notice you can give multi line command by using \ at the end
+> You should try:
+> ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-26.png)
