@@ -736,78 +736,105 @@ https://misc.flogisoft.com/bash/tip_colors_and_formatting
 **For random number use:**
 
 `$((RANDOM%=200))`    # Random number from 0 to 200
-
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-58.png)
 
 
 **Another way to apply math:**
 
 `a=50`
 `echo $((a + 200)) `
-`(pic-59)`
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-59.png)
 
 **Replace first occurrence of <FROM> to <TO> in most recent command:**
 
 `!!:s/<FROM>/<TO>/`
 
-(pic-60)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-60.png)
 
-To check your command history use:
-history
-(pic-61)
+**To check your command history use:**
+
+`history`
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-61.png)
 
 
-
-51) Globe Cheat Sheet:
+**Globe Cheat Sheet:**
 Globe is just simply wildcard !!!
 
-ls *hel*  #List all elements contain words "hel"
-ls .*hello 		#To view hidden file (You can also use "ls *hello")
-ls hello.*g??		# ? can be any word
-ls ????				#List all with 4 word
-ls hello.*g[ab]		# last can be either hello.aga or hello.agb
-ls report-200[1-9].txt	#To list reports from 2001 to 2009
-echo [A-Z]*berry.???	#To find
-echo [ABCDEFG]*berry.???	#To find
+> ls *hel*  #List all elements contain words "hel"
 
-Disable recursive file creation:
-set -o noclobber  
-( It will avoid overlay files (echo "hi" > foo)  Give error when creating a file which already exist)
-(pic-62)
+> ls .*hello 		#To view hidden file (You can also use "ls *hello")
+
+> ls hello.*g??		# ? can be any word
+
+> ls ????				#List all with 4 word
+
+> ls hello.*g[ab]		# last can be either hello.aga or hello.agb
+
+> ls report-200[1-9].txt	#To list reports from 2001 to 2009
+
+> echo [A-Z]*berry.???	#To find
+
+> echo [ABCDEFG]*berry.???	#To find
+
+**Disable recursive file creation:**
+
+`set -o noclobber`
+
+> ( It will avoid overlay files (echo "hi" > foo)  Give error when creating a file which already exist)
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-62.png)
 
 
-Dictionary Cheat Sheet:
 
-declare -A sounds
-sounds[dog]="bark"
-sounds[cow]="moo"
-sounds[bird]="tweet"
-sounds[wolf]="howl"
 
-echo ${sounds[dog]} # Dog's sound
-echo ${sounds[@]}   # All values
-echo ${!sounds[@]}  # All keys
-echo ${#sounds[@]}  # Number of elements
-unset sounds[dog]   # Delete dog
+**Dictionary Cheat Sheet**
 
-for val in "${sounds[@]}"; do
-  echo $val
-done
+> declare -A sounds
 
-for key in "${!sounds[@]}"; do
-  echo $key
-done
+> sounds[dog]="bark"
 
-Change case of Variable:
-STR="HELLO WORLD!"
-echo ${STR,}   #=> "hELLO WORLD!" (lowercase 1st letter)
-echo ${STR,,}  #=> "hello world!" (all lowercase)
+> sounds[cow]="moo"
 
-STR="hello world!"
-echo ${STR^}   #=> "Hello world!" (uppercase 1st letter)
-echo ${STR^^}  #=> "HELLO WORLD!" (all uppercase)
-(pic-63)
+> sounds[bird]="tweet"
 
- Parameter Expansion:
+> sounds[wolf]="howl"
+
+> echo ${sounds[dog]} # Dog's sound
+
+> echo ${sounds[@]}   # All values
+
+> echo ${!sounds[@]}  # All keys
+
+> echo ${#sounds[@]}  # Number of elements
+
+> unset sounds[dog]   # Delete dog
+
+> for val in "${sounds[@]}"; do
+
+>   echo $val
+
+> done
+
+
+> for key in "${!sounds[@]}"; do
+
+>   echo $key
+
+> done
+
+**Change case of Variable:**
+
+`STR="HELLO WORLD!"`
+`echo ${STR,} `  #=> "hELLO WORLD!" (lowercase 1st letter)
+`echo ${STR,,}`  #=> "hello world!" (all lowercase)
+
+`STR="hello world!"`
+`echo ${STR^}`   #=> "Hello world!" (uppercase 1st letter)
+`echo ${STR^^}`  #=> "HELLO WORLD!" (all uppercase)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-63.png)
+
+**Parameter Expansion:**
 	name="Umer"
 	echo ${name}
 	echo ${name/U/u}    #=> "umer" (substitution)
@@ -823,44 +850,55 @@ echo ${STR^^}  #=> "HELLO WORLD!" (all uppercase)
 	${#FOO} #To find length
 
 
-Brace Expansion:
+**Brace Expansion:**
 echo {A,B}.js 
 echo {1..5}
 echo {a..z} 
-(pic-64)
 
-Some CLI Gadget's:
-cal		#calender
-date	#date
-bc		#calculator
-(pic-65)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-64.png)
+
+**Some CLI Gadget's:**
+
+`cal`		#calender
+`date`	#date
+`bc`		#calculator
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-65.png)
 
  
-To open GUI session:
-nautilus
+**To open GUI session:**
 
-Open specific directory in GUI:
-xdg-open 
-(pic-66)
+`nautilus`
 
-To check who is logged in use:
-who
-w		(w is a more detailed who, showing who’s logged in)
-(pic-67)
+**Open specific directory in GUI:**
 
-Some text processing:
-	uniq file.txt   #To remove repeating  and just display one	
-	sort file.txt #Sort
-	diff a b		# diff will report which lines differ between two files
-	cmp a b	#reports which bytes differ between two files
+`xdg-open`
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-66.png)
 
 
-(Note: grep,awk and sed is detail topic i will cover it in future)
+**To check who is logged in use:**
 
-I know it is kind of random and i miss a lot...
-But if you want to find a documentation of specific command use:
-man
+`who`
+`w`		(w is a more detailed who, showing who’s logged in)
+
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-67.png)
+
+**Some text processing:**
+
+	`uniq file.txt`   #To remove repeating  and just display one	`
+	`sort file.txt` #Sort
+	`diff a b`		# diff will report which lines differ between two files
+	`cmp a b`	#reports which bytes differ between two files
+
+
+> Note: grep,awk and sed is detail topic i will cover it in future
+
+
+## if you want to find a documentation of specific command use:
+`man`
 For example: 
-(68 and 69)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-68.png)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-69.png)
 
 
