@@ -54,3 +54,14 @@ To display few lines (Such as first two) you can use:
 `head -n 2 textfile.txt`
 > where -n is the number of line from the top
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-14.png)
+
+Same as that if you want to view last 2 lines you can use:
+`tail -n 2 textfile.txt`
+> where -n is number of line (from the last)
+![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-15.png)
+
+
+
+
+
+
