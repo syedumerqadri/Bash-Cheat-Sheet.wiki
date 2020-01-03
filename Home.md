@@ -33,6 +33,12 @@ Linux Terminal Commands run on bash,Try writing "ls" in bashfile.sh and execute 
 `!!`
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-8.png)
 
+**Copy file in bash:**
+
+cp bashfile.sh ~/Desktop
+
+#Copy this file to desktop
+
 **Comment's in Bash**
 Sometimes we want to write notes in the file but don't want to show or execute it,
 For that we use comments:
