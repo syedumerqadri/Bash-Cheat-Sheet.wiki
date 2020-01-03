@@ -771,31 +771,31 @@ Globe is just simply wildcard !!!
 
 **Parameter Expansion:**
 
-	`name="Umer"`
+	name="Umer"
 
-	`echo ${name}`
+	echo ${name}
 
-	`echo ${name/U/u}`    #=> "umer" (substitution)
+	echo ${name/U/u}    #=> "umer" (substitution)
 
-	`echo ${name:0:2}`    #=> "Um" (slicing)
+	echo ${name:0:2}   #=> "Um" (slicing)
 
-	`echo ${name::2}`     #=> "Um" (slicing)
+	echo ${name::2}     #=> "Um" (slicing)
 
-	`echo ${name::-1}`    #=> "Ume" (slicing)
+	echo ${name::-1}    #=> "Ume" (slicing)
 
-	`echo ${name:(-1)}`   #=> "r" (slicing from right)
+	echo ${name:(-1)}   #=> "r" (slicing from right)
 
-	`echo ${name:(-2):1}` #=> "e" (slicing from right)
+	echo ${name:(-2):1} #=> "e" (slicing from right)
 
-	`echo ${food:-Cake}`  #=> $food or "Cake"
+	echo ${food:-Cake}  #=> $food or "Cake"
 
-	`STR="Hello world"`
+	STR="Hello world"
 
-	`echo ${STR:6:5}`   # "world"
+	echo ${STR:6:5}   # "world"
 
-	`echo ${STR:-5:5}`  # "world"
+	echo ${STR:-5:5}  # "world"
 
-	`${#FOO}` #To find length
+	${#FOO} #To find length
 
 
 **Brace Expansion:**
