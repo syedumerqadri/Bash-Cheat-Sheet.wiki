@@ -600,16 +600,6 @@ See the picture:
 
 > echo $(( $n1 % $n2 ))
 
-**Small Script to convert Hex value to Decimal:**
-
-> echo "Enter Hex Number"
-
-> read Hex
-
-> echo -n "The Decimal value of $Hex is:"
-
-> echo "obase=10; ibase=16; $Hex" | bc
-
 **Taking user input with script:**
 See the image
 
@@ -828,11 +818,6 @@ Globe is just simply wildcard !!!
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-65.png)
 
- 
-**To open GUI session:**
-
-`nautilus`
-
 **Open specific directory in GUI:**
 
 `xdg-open`
@@ -850,13 +835,13 @@ Globe is just simply wildcard !!!
 
 **Some text processing:**
 
-	`uniq file.txt`   #To remove repeating  and just display one
-	`
-	`sort file.txt` #Sort
+	uniq file.txt   #To remove repeating  and just display one
+	
+	sort file.txt #Sort
 
-	`diff a b`		# diff will report which lines differ between two files
+	diff a b	# diff will report which lines differ between two files
 
-	`cmp a b`	#reports which bytes differ between two files
+	cmp a b  	#reports which bytes differ between two files
 
 
 > Note: grep,awk and sed is detail topic i will cover it in future
