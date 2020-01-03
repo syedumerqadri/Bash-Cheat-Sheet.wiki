@@ -369,38 +369,6 @@ Try using -ne:
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-42.png)
 
-**Other ways to write "And Operator"**
-> age=5          #Declare Variable
-
-> if [[ "$age" -gt 18  &&  "$age" -lt 40 ]]
-
-> then
-
-> 	echo "Welcome"
-
-> else
-
-> 	echo "Noooo"
-
-> fi
-
-> Another:
-
-> age=5          #Declare Variable
-
-> if [ "$age" -gt 18  -a  "$age" -lt 40 ]
-
-> then
-
-> 	echo "Welcome"
-
-> else
-
-> 	echo "Noooo"
-
-> fi
-
-
 **OR Operator:**
 
 > age=5          #Declare Variable
