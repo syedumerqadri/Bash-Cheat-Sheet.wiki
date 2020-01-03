@@ -167,11 +167,6 @@ Consider there is a long file you want to read by scrolling by using pipe "|" yo
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-29.png)
 >Note: Press Enter to scroll...
 
-
-**To count word from any file:**
-
-`echo "example document" | wc`
-
 **Redirect output on specific file:**
 
 `cat textfile1.txt > textfile2.txt `
