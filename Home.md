@@ -34,7 +34,18 @@ Linux Terminal Commands run on bash,Try writing "ls" in bashfile.sh and execute 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-8.png)
 
 **Comment's in Bash**
-![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-9.png)
+Sometimes we want to write notes in the file but don't want to show or execute it,
+For that we use comments:
+
+Single-Line Comments:
+#This is single-line comment
+
+Multiline Comments:
+<<COMMENT
+      These are
+      multi-line 
+      comments 
+COMMENT
 
 **To check current directory type**
 `pwd`
