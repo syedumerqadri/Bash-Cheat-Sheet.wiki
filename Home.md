@@ -147,6 +147,11 @@ You call also use curl for this:
 > You should try:
 > ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-26.png)
 
+**Create tar file:**
+
+tar -cf ziped-file.tar myfile
+
+
 **Unzip tar file:**
 
 `tar -xf ziped-file.tar`
