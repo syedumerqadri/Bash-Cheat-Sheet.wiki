@@ -41,10 +41,16 @@ Single-Line Comments:
 #This is single-line comment
 
 Multiline Comments:
+
 <<COMMENT
+
+
       These are
       multi-line 
       comments 
+
+
+
 COMMENT
 
 **To check current directory type**
