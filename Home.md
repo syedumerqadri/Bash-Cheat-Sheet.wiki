@@ -387,62 +387,6 @@ Try using -ne:
 
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-43.png)
 
-**While Loop (Condition 1)**
-
-> cha=1
-
-> while [ $cha -lt 11  ]
-
-> do
-
-> 	echo "$cha"
-
-> 	cha=$(( cha+1 )) 
-
-> done
-
-![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-44.png)
-
-
-**While Loop (Condition 2)**
-
-> cha=1
-
-> while [[ $cha -lt 11  ]]; do   #It will print it till the 10
-
-> 	 echo "$cha"
-
-> 	 cha=$(( cha+1 ))
-
-> done
-
-**While Loop (Condition 3)**
-
-> cha=1
-
-> while [[ $cha -le 11  ]]; do   #It will print it till the 11
-
-> 	echo "$cha"
-
-> 	cha=$(( cha+1 )) 
-
-> done
-
-**until loop (Condition 4)**
-
-The until loop is used to execute a given set of commands as long as the given condition evaluates to false.
-
-> cha=1
-
-> until [[ $cha -le 11  ]]; do   #It will print it till the 11
-
-> 	echo "$cha"
-
-> 	cha=$(( cha+1 )) 
-
-> done
-
-
 **for loop:**
 
 > for i in 1 2 3 4 5
@@ -646,15 +590,15 @@ See the picture:
 
 > n2=20
 
-> echo $(expr $n1 + $n2 )
+> echo $(($n1 + $n2 ))
 
-> echo $(expr $n1 + $n2 )
+> echo $(( $n1 + $n2 ))
 
-> echo $(expr $n1 \* $n2 )
+> echo $(( $n1 \* $n2 ))
 
-> echo $(expr $n1 / $n2 )
+> echo $(( $n1 / $n2 ))
 
-> echo $(expr $n1 % $n2 )
+> echo $(( $n1 % $n2 ))
 
 **Small Script to convert Hex value to Decimal:**
 
