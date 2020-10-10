@@ -454,7 +454,7 @@ Try also using:
 
 > done
 
-> Another thing you can do:
+> #Another thing you can do:
 
 > for i in {0..20..2}	# count from 0 to 20 with the gap of 2
 
