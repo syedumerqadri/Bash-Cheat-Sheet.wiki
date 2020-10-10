@@ -66,6 +66,7 @@ COMMENT
 **Reading file**
 
 First, create a text file
+
 ![](https://github.com/syedumerqadri/Bash-Cheat-Sheet/blob/master/Images/pic-11.png)
 
 Then write something in it
